@@ -1,0 +1,107 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7f7f7;
+    display: flow-root;
+}
+
+nav {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-evenly;
+    border: 1px solid #ddd;
+    margin: 1px    
+}
+
+.right-side-container{
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    border: none;    
+    gap: 20px;
+    text-decoration: black;
+    
+}
+
+input{
+    border-radius: 0.8rem;
+}
+
+
+.buttons {
+    border: none;
+    background-color: rgb(98, 98, 190);
+    color: white;
+    gap: 20px;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.buttons2 {
+    border: none;
+    color: black;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.buttons3{
+    border: none;
+    background-color: yellow;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.sec-nav {
+    display: flex;
+    justify-content: center;
+    width: 100vh;
+}
+
+.cerdasmyahh {
+    width: 200px;
+    padding-top: 50px;
+    padding-right: 0px;
+    padding-bottom: 50px;
+    padding-left: 250px;
+}
+
+.nav-two {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.yapbox{
+    justify-items: center;
+}
+
+.flexboxing {
+    justify-items: center;
+}
+
+.flexboxong{
+    justify-items: center;
+}
+
+.flexbaxang{
+    justify-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.cerdas{
+    width: 500px;
+    height: auto;
+    margin-left: 400px;
+    margin-top: -550px;
+}
+
+.ibanez{
+    display: flex;
+    justify-content: space-between;
+}
+
